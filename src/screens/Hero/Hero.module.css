@@ -1,0 +1,155 @@
+.heroSection {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-top: clamp(132px, 16vh, 180px);
+  margin-top: 0;
+  isolation: isolate;
+}
+
+.lampLayer {
+  position: absolute;
+  top: -22vh;
+  bottom: 0;
+  left: 50%;
+  width: 124vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  opacity: 0.9;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.bgTypography {
+  position: absolute;
+  top: 26%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(100%, 1500px);
+  text-align: center;
+  font-size: min(9.7vw, 186px);
+  font-family: var(--font-sans);
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  z-index: 0;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  gap: 0.35vw;
+  letter-spacing: -0.02em;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.outlineText {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--text-main);
+  text-stroke: 2px var(--text-main);
+}
+
+.solidText {
+  color: var(--text-main);
+}
+
+.photoContainer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100vw, 1320px);
+  max-width: 100%;
+  height: min(98vh, 1360px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 3;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.photoMotion {
+  width: 100%;
+  height: 100%;
+  will-change: transform, opacity;
+}
+
+.heroPhoto {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  opacity: 1;
+  transform: translateY(18%);
+  filter: grayscale(1) contrast(1.06) brightness(0.94);
+}
+
+@media (max-width: 1024px) {
+  .heroSection {
+    padding-top: 148px;
+  }
+
+  .lampLayer {
+    top: -12vh;
+    width: 132vw;
+    opacity: 0.82;
+  }
+
+  .bgTypography {
+    flex-direction: column;
+    gap: 0;
+    top: 14%;
+    font-size: 15vw;
+    width: min(100%, 1200px);
+  }
+
+  .photoContainer {
+    left: 50%;
+    bottom: 0;
+    width: min(90vw, 860px);
+    height: min(90vh, 980px);
+  }
+
+  .heroPhoto {
+    transform: translateY(15%);
+    filter: grayscale(1) contrast(1.05) brightness(0.95);
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding-top: 156px;
+    min-height: 100svh;
+    margin-top: 0;
+  }
+
+  .lampLayer {
+    top: -8vh;
+    width: 150vw;
+    opacity: 0.72;
+  }
+
+  .bgTypography {
+    font-size: 19vw;
+    top: 92px;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    transform: translateX(-50%);
+  }
+
+  .photoContainer {
+    left: 50%;
+    width: min(98vw, 640px);
+    height: min(82vh, 860px);
+    bottom: 0;
+  }
+
+  .heroPhoto {
+    transform: translateY(12%);
+    filter: grayscale(1) contrast(1.04) brightness(0.96);
+  }
+}

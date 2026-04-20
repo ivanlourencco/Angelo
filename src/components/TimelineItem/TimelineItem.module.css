@@ -1,0 +1,149 @@
+.timelineItem {
+  position: relative;
+  padding-left: 52px;
+  margin-bottom: 32px;
+  z-index: 1;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: 16px;
+  top: 6px;
+  bottom: -32px;
+  width: 2px;
+  background-color: var(--bg-hover);
+  z-index: 3;
+}
+
+.timelineItem:last-child::before {
+  display: none;
+}
+
+.dot {
+  position: absolute;
+  left: 10px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  border: 2px solid var(--bg-dark);
+  box-shadow: 0 0 0 4px var(--timeline-ring);
+  z-index: 4;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  padding: 24px;
+}
+
+.glowCard {
+  width: 100%;
+  overflow: hidden;
+  padding: 0 !important;
+  gap: 0 !important;
+}
+
+@media (max-width: 768px) {
+  .timelineItem {
+    padding-left: 42px;
+  }
+  
+  .content {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+
+  .company {
+    font-size: 14px;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.headerMain {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatarWrap {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-default);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 24px rgba(2, 8, 18, 0.16);
+}
+
+.avatarWrap :global(img) {
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.title {
+  font-size: 20px;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.company {
+  color: var(--primary);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.date {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-family: var(--font-mono);
+  margin-top: 4px;
+}
+
+.description {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.description ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.description li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .avatarWrap {
+    width: 44px;
+    height: 44px;
+  }
+}

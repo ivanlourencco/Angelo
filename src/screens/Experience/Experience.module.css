@@ -1,0 +1,30 @@
+.experienceSection {
+  padding: var(--space-7) 0;
+}
+
+.title {
+  font-size: var(--space-5);
+  margin-bottom: var(--space-5);
+  color: var(--text-main);
+  text-align: center;
+}
+
+.timelineContainer {
+  margin-left: 0;
+  padding-left: 12px;
+}
+
+.initialsAvatar {
+  color: var(--text-main);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.cpflLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.28);
+  transform-origin: center;
+}

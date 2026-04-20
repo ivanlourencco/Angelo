@@ -1,0 +1,37 @@
+.background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.background::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 28% 30%, var(--ambient-a), transparent 16%),
+    radial-gradient(circle at 68% 56%, var(--ambient-b), transparent 18%),
+    radial-gradient(circle at 50% 80%, var(--ambient-c), transparent 18%);
+  opacity: 0.9;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .background::before {
+    opacity: 0.58;
+  }
+
+  .canvas {
+    opacity: 0.62;
+  }
+}

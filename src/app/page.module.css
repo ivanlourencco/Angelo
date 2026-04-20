@@ -1,0 +1,23 @@
+.contentWrapper {
+  position: relative;
+}
+
+.afterHeroSection {
+  position: relative;
+  z-index: 1;
+}
+
+.footerWrap {
+  position: relative;
+  z-index: 1;
+}
+
+.neuralSection {
+  position: relative;
+  z-index: 1;
+}
+
+.neuralContent {
+  position: relative;
+  z-index: 1;
+}

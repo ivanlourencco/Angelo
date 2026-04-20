@@ -1,0 +1,35 @@
+.switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.button {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0;
+  cursor: pointer;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.button:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.active {
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .switcher {
+    gap: 10px;
+  }
+
+  .button {
+    font-size: 11px;
+  }
+}

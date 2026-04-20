@@ -1,0 +1,167 @@
+.navbarContainer {
+  position: fixed;
+  top: 28px;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  pointer-events: none;
+}
+
+:global(body.loading-active) .navbarContainer {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.profileAnchor,
+.navGroup,
+.actionCluster,
+.menuToggle,
+.mobilePanel {
+  pointer-events: auto;
+}
+
+.profileAnchor {
+  justify-self: start;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 10px 24px rgba(2, 8, 18, 0.18);
+}
+
+.navGroup {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+
+.navLink {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.navLink:hover {
+  color: #fff;
+}
+
+.actionCluster {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.utilityGroup {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ctaLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition: opacity var(--transition-fast);
+}
+
+.ctaLink:hover {
+  opacity: 0.8;
+}
+
+.menuToggle {
+  display: none;
+  border: none;
+  background: transparent;
+  color: #fff;
+  padding: 0;
+  cursor: pointer;
+}
+
+.mobilePanel {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .navbarContainer {
+    padding: 0 20px;
+  }
+
+  .navGroup {
+    display: none;
+  }
+
+  .utilityGroup {
+    display: none;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobilePanel {
+    display: none;
+    position: fixed;
+    top: 64px;
+    right: 20px;
+    width: min(280px, calc(100vw - 40px));
+    padding: 10px 0;
+    background: rgba(6, 12, 22, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 18px 42px rgba(2, 8, 18, 0.28);
+    flex-direction: column;
+  }
+
+  .mobilePanelOpen {
+    display: flex;
+  }
+}
+
+.mobileLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.mobileLink:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 767px) {
+  .navbarContainer {
+    padding: 0 16px;
+  }
+
+  .actionCluster {
+    gap: 12px;
+  }
+
+  .ctaLink {
+    display: none;
+  }
+}

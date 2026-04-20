@@ -1,0 +1,17 @@
+.toggle {
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.82);
+  cursor: pointer;
+  padding: 0;
+  transition: color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.toggle:hover {
+  color: #fff;
+}

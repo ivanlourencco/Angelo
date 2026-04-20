@@ -1,0 +1,59 @@
+.container {
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 7px;
+  font-family: var(--font-sans);
+}
+
+.name {
+  font-weight: 500;
+  color: var(--text-main);
+  font-size: 15px;
+}
+
+.rating {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-family: var(--font-mono);
+}
+
+.stars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.starWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.starWrap :global(svg) {
+  width: 15px;
+  height: 15px;
+}
+
+.starFilled {
+  color: rgba(255, 255, 255, 0.96);
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.12));
+}
+
+.starEmpty {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+@media (max-width: 768px) {
+  .stars {
+    gap: 4px;
+  }
+
+  .starWrap :global(svg) {
+    width: 13px;
+    height: 13px;
+  }
+}
